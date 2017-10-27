@@ -1,0 +1,1 @@
+We skillfully figured out that we have been doing everything wrong. We need to use root.mainloop() and the library file of Tkinter instead of the simplistic while true loops. 
